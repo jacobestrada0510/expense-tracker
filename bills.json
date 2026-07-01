@@ -1,0 +1,34 @@
+{
+    "paychecks": [
+        {
+            "name": "Jacob",
+            "amount": 2300.0,
+            "frequency": "monthly",
+            "day": 8
+        },
+        {
+            "name": "Wife",
+            "amount": 1800,
+            "frequency": "biweekly",
+            "day": "Tuesday",
+            "reference_date": "2026-06-16"
+        }
+    ],
+    "bills": [
+        {
+            "name": "Honda",
+            "amount": 679,
+            "due_day": 5
+        },
+        {
+            "name": "AT&T",
+            "amount": 278,
+            "due_day": 5
+        },
+        {
+            "name": "Bass Pro Shop",
+            "amount": 50,
+            "due_day": 1
+        }
+    ]
+}
